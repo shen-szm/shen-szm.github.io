@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>沈展鸣 Shen Zhanming · 把「敢想」飞成现实</title>
+    <meta
+      name="description"
+      content="沈展鸣的个人网站：广州商学院市场营销 2024 级，低空飞行器工作室负责人。无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏，以及学业、任职、荣誉与志愿服务经历。"
+    />
+    <meta name="theme-color" content="#0a1020" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="沈展鸣 Shen Zhanming · 把「敢想」飞成现实" />
+    <meta
+      property="og:description"
+      content="市场营销专业出身，自学飞控与视觉算法。无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏。"
+    />
+    <meta property="og:image" content="assets/hero-cockpit.jpg" />
+    <meta property="og:locale" content="zh_CN" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232b63f6'/%3E%3Cstop offset='.55' stop-color='%237b5cff'/%3E%3Cstop offset='1' stop-color='%23ff5c8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23fff'/%3E%3C/svg%3E"
+    />
+    <script>
+      // 在首次绘制前恢复主题，避免闪烁
+      (function () {
+        document.documentElement.classList.add("js");
+        try {
+          var saved = localStorage.getItem("szm-site-theme");
+          if (saved === "night" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+            document.documentElement.dataset.theme = "night";
+          }
+        } catch (error) {
+          /* 隐私模式下无法读取存储，保持默认主题 */
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#home" aria-label="回到首页">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Shen Zhanming</span>
+      </a>
+      <nav class="nav" aria-label="页面导航">
+        <a class="active" href="#home">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#education">学业任职</a>
+        <a href="#projects">项目</a>
+        <a href="#honors">荣誉</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ============ 首页 ============ -->
+      <section class="hero" id="home">
+        <div class="hero-particles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="hero-kicker">广州商学院 · 市场营销 2024 级</p>
+            <h1>把「敢想」<br /><span class="grad-text">飞成现实</span></h1>
+            <p class="hero-lede">市场营销专业出身，自学飞控与视觉算法。<br />课余时间，大多交给了实验室和赛场。</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#projects">看看我的项目</a>
+              <a class="button button-outline-light" href="#contact">联系我</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="核心履历数据">
+            <div class="status-pill" aria-label="状态与主题切换">
+              <button class="theme-toggle" type="button" id="themeToggle" aria-label="切换到夜间主题">☼</button>
+              <strong><i aria-hidden="true"></i>2024 级 · 本科在读</strong>
+            </div>
+
+            <div class="profile-card">
+              <div class="profile-head">
+                <img class="profile-avatar" src="assets/avatar.webp" alt="沈展鸣的照片" width="76" height="76" />
+                <div>
+                  <p class="profile-pill">👋 Hi，我是沈展鸣</p>
+                  <h2>沈展鸣 <small>Shen Zhanming</small></h2>
+                </div>
+              </div>
+              <p class="profile-school">
+                <span>广州商学院（本科）· 市场营销 · 2024 级</span>
+                <span>低空飞行器工作室负责人 · 学院团委学生副书记</span>
+              </p>
+              <div class="hero-chips" aria-label="个人标签">
+                <span>跨专业自学者</span>
+                <span>无人机 &amp; 机器人</span>
+                <span>AI 应用探索者</span>
+                <span>学生骨干</span>
+              </div>
+              <div class="metric-grid">
+                <div><strong>3.81</strong><span>学年绩点</span></div>
+                <div><strong>前 2%</strong><span>专业排名</span></div>
+                <div><strong>5 项</strong><span>国家级奖项</span></div>
+                <div><strong>272h+</strong><span>志愿服务</span></div>
+              </div>
+              <p
+                class="profile-intro typewriter-intro"
+                data-text="欢迎来到我的个人网站！我是沈展鸣，广州商学院市场营销专业 2024 级学生。课余时间大多交给了实验室和赛场：自学飞控与视觉算法，带着跨专业团队做无人机视觉识别与航路规划，也在把 AI 情绪陪伴平台「咕哝」推向产品化。向下探索我的经历与作品吧。"
+              >
+                欢迎来到我的个人网站！我是沈展鸣，广州商学院市场营销专业 2024 级学生。课余时间大多交给了实验室和赛场：自学飞控与视觉算法，带着跨专业团队做无人机视觉识别与航路规划，也在把
+                AI 情绪陪伴平台「咕哝」推向产品化。向下探索我的经历与作品吧。
+              </p>
+              <div class="hero-match-card" aria-label="首页 JD 快速匹配">
+                <label for="quickJdText">AI 岗位匹配器</label>
+                <div class="quick-match-row">
+                  <input id="quickJdText" type="text" placeholder="粘贴岗位 JD，看看我和岗位的匹配度" />
+                  <button class="quick-match-button" id="quickMatchBtn" type="button">开始匹配 →</button>
+                </div>
+                <label class="quick-upload" for="quickJdFile">或上传 JD 文件（.txt / .pdf）</label>
+                <input id="quickJdFile" type="file" accept=".txt,.pdf,text/plain,application/pdf" hidden />
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="向下探索">
+          <span>向下探索</span>
+          <b aria-hidden="true">⌄</b>
+        </a>
+      </section>
+
+      <!-- ============ 关于我 ============ -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2>关于我</h2>
+            <p>商学院里爱泡实验室的那一个。商科的训练让我习惯先判断“问题值不值得解决”，自学的技术让我能把方案真正做出来。</p>
+          </div>
+
+          <div class="ability-grid">
+            <article class="reveal">
+              <span class="ability-icon blue" aria-hidden="true">🚁</span>
+              <h3>跨专业自学</h3>
+              <strong>把「敢想」飞成现实</strong>
+              <p>市场营销专业出身，自学飞控与视觉算法，牵头搭建无人机视觉识别与航路规划平台。为定位一个姿态参数异常，把飞控日志逐条导出比对、调试到深夜；带队在操场、楼顶分场景采样、训练模型，从“飞得起来”做到“飞得稳、飞得准”。</p>
+            </article>
+            <article class="reveal">
+              <span class="ability-icon violet" aria-hidden="true">🤖</span>
+              <h3>AI 应用探索</h3>
+              <strong>多智能体产品实践者</strong>
+              <p>牵头面向青年群体的 AI 情绪陪伴平台「咕哝」的产品化探索：学生端、教师端与桌面陪伴机器人，用多智能体工作流串起安全分流、观察摘要与教师裁决。线上服务已上线并完成 ICP 备案，项目以开源形式发布。</p>
+            </article>
+            <article class="reveal">
+              <span class="ability-icon coral" aria-hidden="true">📊</span>
+              <h3>数据与商业洞察</h3>
+              <strong>市场营销 × 数据分析</strong>
+              <p>用商科视角做技术项目：牵头项目获全国大学生数据要素素质大赛全国一等奖；搭建珠海斗门智慧农田监测大屏，把卫星墒情、蒸散决策与 NDVI 苗情做成一眼能读懂的农情看板。</p>
+            </article>
+            <article class="reveal">
+              <span class="ability-icon mint" aria-hidden="true">🧭</span>
+              <h3>组织与服务</h3>
+              <strong>学生骨干 · 志愿者</strong>
+              <p>任学院团委学生副书记、班团支书兼班长、协会秘书长，组织招新培训与赛事动员，把“传帮带”落到日常；累计志愿服务 272 小时，连续两年获“三下乡”暨“百千万工程”突击队行动优秀个人。</p>
+            </article>
+          </div>
+
+          <div class="moments reveal">
+            <div class="moments-head">
+              <h3>成长剪影</h3>
+              <p>赛场、讲台与外出参访的现场</p>
+            </div>
+            <div class="moment-grid">
+              <button class="moment moment-wide" type="button" data-lightbox="moments" data-full="assets/photo-stage.jpg" data-caption="现场答辩 · 项目路演">
+                <img src="assets/photo-stage.jpg" alt="在报告厅舞台上进行项目答辩" loading="lazy" width="1200" height="800" />
+                <span>现场答辩</span>
+              </button>
+              <button class="moment" type="button" data-lightbox="moments" data-full="assets/photo-podium.jpg" data-caption="比赛演讲 · 课堂路演">
+                <img src="assets/photo-podium.jpg" alt="在讲台前持话筒演讲" loading="lazy" width="1200" height="800" />
+                <span>比赛演讲</span>
+              </button>
+              <button class="moment" type="button" data-lightbox="moments" data-full="assets/photo-pitch.jpg" data-caption="项目路演 · 红色文旅方案汇报">
+                <img src="assets/photo-pitch.jpg" alt="在舞台大屏前汇报方案" loading="lazy" width="1060" height="795" />
+                <span>项目路演</span>
+              </button>
+              <button class="moment" type="button" data-lightbox="moments" data-full="assets/photo-campus.jpg" data-caption="外出参访 · 香港中文大学（深圳）">
+                <img src="assets/photo-campus.jpg" alt="外出参访时在校园里留影" loading="lazy" width="864" height="490" />
+                <span>外出参访</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 学业 · 任职 ============ -->
+      <section class="section section-tinted" id="education">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">EDUCATION &amp; LEADERSHIP</p>
+            <h2>学业 · 任职经历</h2>
+            <p>科创没有挤掉学业，服务同学也没有挤掉科创。绩点、竞赛、学生工作与志愿服务，是我大学生活里同时转动的四片桨叶。</p>
+          </div>
+
+          <div class="education-stack">
+            <article class="education-panel reveal">
+              <div class="panel-title">
+                <span class="panel-icon" aria-hidden="true">🎓</span>
+                <h3>教育经历</h3>
+              </div>
+              <div class="school-card">
+                <div class="school-mark" aria-hidden="true">广商</div>
+                <div class="school-copy">
+                  <h4>广州商学院（本科）</h4>
+                  <p>市场营销 · 广州 · 2024.9 - 2028.6</p>
+                  <div class="mini-tags">
+                    <span>本科</span>
+                    <span>市场营销</span>
+                    <span>校二等奖学金 ×2</span>
+                  </div>
+                  <ul class="honor-list">
+                    <li>🏆 学年绩点 3.81，专业排名 3 / 前 2%，综合测评排名 4 / 前 2.6%</li>
+                    <li>🏆 连续两学年获校级二等奖学金，2025 年度「优秀共青团员」</li>
+                    <li>🏆 主持大创项目获省级结项、校级立项，计算机软件著作权已登记 1 项、受理 1 项</li>
+                  </ul>
+                </div>
+                <figure class="school-photo">
+                  <img src="assets/photo-pitch-full.jpg" alt="沈展鸣在舞台上汇报项目" loading="lazy" width="900" height="1200" />
+                </figure>
+              </div>
+              <div class="skill-strip" aria-label="专业技能">
+                <h4>专业技能</h4>
+                <div class="skill-columns">
+                  <div>
+                    <strong>01 无人机与视觉</strong>
+                    <p><span>飞控调试</span><span>视觉识别</span><span>航路规划</span><span>样本采集与模型训练</span></p>
+                  </div>
+                  <div>
+                    <strong>02 AI 应用开发</strong>
+                    <p><span>Vue 3</span><span>FastAPI</span><span>多智能体工作流</span><span>大模型接入</span></p>
+                  </div>
+                  <div>
+                    <strong>03 数据与商业</strong>
+                    <p><span>数据可视化</span><span>卫星遥感数据</span><span>商业策划</span><span>项目统筹</span></p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="education-panel reveal">
+              <div class="panel-title">
+                <span class="panel-icon" aria-hidden="true">💼</span>
+                <h3>任职经历 · 5 个岗位</h3>
+              </div>
+              <div class="role-carousel" data-carousel>
+                <div class="role-viewport" data-carousel-viewport>
+                  <div class="role-track" data-carousel-track>
+                    <article class="role-card">
+                      <div class="role-top">
+                        <span class="role-icon" aria-hidden="true">🧭</span>
+                        <span class="badge badge-now">现任</span>
+                      </div>
+                      <h4>学生副书记</h4>
+                      <p class="role">管理学院团委</p>
+                      <p>协助老师统筹全院团务工作，分管实践部、新媒体部，统筹活动宣发与实践活动组织；负责 i 志愿平台管理、创新创业大赛组织及相关实践项目推进落地。</p>
+                      <div class="mini-tags"><span>分管 2 个部门</span><span>全院团务</span><span>赛事组织</span></div>
+                    </article>
+                    <article class="role-card">
+                      <div class="role-top">
+                        <span class="role-icon" aria-hidden="true">🤝</span>
+                        <span class="badge badge-now">现任</span>
+                      </div>
+                      <h4>团支书兼班长</h4>
+                      <p class="role">市场营销 2404 班</p>
+                      <p>主持团支部「三会两制一课」，按月开展主题团日，班级团支部运转规范有序；协调班委落实同学诉求，做好师生沟通桥梁，班级凝聚力持续提升。</p>
+                      <div class="mini-tags"><span>三会两制一课</span><span>主题团日</span><span>师生沟通</span></div>
+                    </article>
+                    <article class="role-card">
+                      <div class="role-top">
+                        <span class="role-icon" aria-hidden="true">🤖</span>
+                        <span class="badge badge-now">现任</span>
+                      </div>
+                      <h4>秘书长</h4>
+                      <p class="role">智能机器人协会</p>
+                      <p>负责协会日常运营，保障社团年度工作有序推进；统筹秋季招新、新会员培训，组织技术研讨与跨社团交流。</p>
+                      <div class="mini-tags"><span>日常运营</span><span>招新培训</span><span>技术研讨</span></div>
+                    </article>
+                    <article class="role-card">
+                      <div class="role-top">
+                        <span class="role-icon" aria-hidden="true">🚁</span>
+                        <span class="badge badge-now">现任</span>
+                      </div>
+                      <h4>负责人</h4>
+                      <p class="role">低空飞行器工作室</p>
+                      <p>牵头工作室日常管理与项目研发，组织航模飞行训练与技术研讨，推进无人机视觉识别、航路规划等方向实践；带队参加中国大学生飞行器设计创新大赛。</p>
+                      <div class="mini-tags"><span>项目研发</span><span>飞行训练</span><span>带队参赛</span></div>
+                    </article>
+                    <article class="role-card">
+                      <div class="role-top">
+                        <span class="role-icon" aria-hidden="true">📣</span>
+                        <span class="badge">曾任</span>
+                      </div>
+                      <h4>新媒部负责人</h4>
+                      <p class="role">管理学院团委</p>
+                      <p>负责学院团委新媒体部门的工作，统筹活动宣发与内容产出；在 2025—2026 学年团委工作考核中获评「优秀部门负责人」。</p>
+                      <div class="mini-tags"><span>新媒体运营</span><span>活动宣发</span><span>优秀部门负责人</span></div>
+                    </article>
+                  </div>
+                </div>
+                <div class="carousel-controls" aria-label="任职经历轮播控件">
+                  <button class="carousel-nav" type="button" data-carousel-prev aria-label="上一组任职经历" title="上一组">‹</button>
+                  <div class="carousel-dots" data-carousel-dots aria-label="轮播页面"></div>
+                  <button class="carousel-nav" type="button" data-carousel-next aria-label="下一组任职经历" title="下一组">›</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="education-panel reveal">
+              <div class="volunteer-grid">
+                <div class="volunteer-copy">
+                  <div class="panel-title">
+                    <span class="panel-icon" aria-hidden="true">❤️</span>
+                    <h3>志愿服务</h3>
+                  </div>
+                  <p class="volunteer-hours"><strong>272</strong><span>小时 37 分</span><small>i 志愿系统 + 纸质志愿服务证书</small></p>
+                  <p class="volunteer-motto">服务体会：先听清需求，再提供力所能及的帮助。</p>
+                  <ul class="volunteer-list">
+                    <li><b>「三下乡」暨「百千万工程」突击队</b><span>2025、2026 年暑期连续两年获评优秀个人</span></li>
+                    <li><b>友伴服务与国测志愿</b><span>参加友伴服务活动，参与学生第二党支部国测志愿服务</span></li>
+                    <li><b>迎新志愿服务</b><span>参与本科及专升本迎新志愿活动</span></li>
+                    <li><b>校园活动保障</b><span>招聘会物资搬运与机动工作，协助毕业典礼及毕业照拍摄</span></li>
+                    <li><b>学雷锋月系列活动</b><span>「传承雷锋精神，争做时代新人」系列活动</span></li>
+                    <li><b>救护学习与公益参与</b><span>红十字救护培训、蓝天救援队新人见面会</span></li>
+                  </ul>
+                </div>
+                <figure class="volunteer-photo">
+                  <img src="assets/photo-volunteer.jpg" alt="身穿红色志愿者马甲在迎新现场搬运行李" loading="lazy" width="1000" height="750" />
+                  <figcaption>迎新志愿服务现场</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 项目经历 ============ -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">PROJECTS</p>
+            <h2>项目经历</h2>
+            <p>从看不懂飞控参数，到带队完成研发、把作品送上全国赛场；从竞赛成果出发，继续向真实场景延伸。</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-feature reveal">
+              <div class="project-media">
+                <img src="assets/project-drone.jpg" alt="中国大学生飞行器设计创新大赛现场，参赛飞机陈列在舞台上" loading="lazy" width="1400" height="630" />
+                <span class="project-badge">FLAGSHIP</span>
+              </div>
+              <div class="project-body">
+                <span class="project-icon" aria-hidden="true">🚁</span>
+                <h3>读懂大地 · 飞轮未来</h3>
+                <p class="project-kicker">基于视觉识别与自适应航线的智慧农业解决方案 · 负责人</p>
+                <div class="project-stats">
+                  <span><strong>全国二等奖</strong>商业精英挑战赛创业计划赛道</span>
+                  <span><strong>赛区三等奖</strong>中国大学生飞行器设计创新大赛</span>
+                  <span><strong>省赛三等奖</strong>中国机器人及人工智能大赛</span>
+                </div>
+                <p class="feature-copy">
+                  我不是飞行器专业的学生，却把两年里的大部分课余时间交给了实验室。图传信号不稳、转弯偏航、识别准确率上不去，是团队反复要啃的硬骨头：没有现成教材，就把飞控日志逐条导出比对；为了提高识别准确率，带着队员在操场、楼顶等不同场景反复采集样本，按光照与背景分类整理后再一版版训练模型。从“飞得起来”到“飞得稳、飞得准”，中间是反复的试飞、返修与重新配平。
+                </p>
+                <ol class="milestones" aria-label="项目里程碑">
+                  <li><time>2024</time><span>起步方案《基于视觉识别与自动航线的农业施肥方案》获“挑战杯”广东青年大学生创新创业大赛“绿美广东”专项赛二等奖</span></li>
+                  <li><time>2026.06</time><span>主持的大创项目获省级结项、校级立项；计算机软件著作权已登记 1 项、受理 1 项</span></li>
+                  <li><time>2026.07</time><span>中国大学生飞行器设计创新大赛南部赛区三等奖，中国机器人及人工智能大赛广东省选拔赛三等奖</span></li>
+                  <li><time>2026.10</time><span>《读懂大地 · 飞轮未来》获全国高校商业精英挑战赛创业计划赛道全国总决赛二等奖，并继续向真实场景延伸</span></li>
+                </ol>
+                <div class="project-tags">
+                  <span>飞控调试</span>
+                  <span>视觉识别</span>
+                  <span>航路规划</span>
+                  <span>样本采集与模型训练</span>
+                  <span>大创省级结项</span>
+                  <span>软件著作权</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="assets/project-gunong.jpg" alt="咕哝学生端的像素风格房间插画" loading="lazy" width="1280" height="719" />
+              </div>
+              <div class="project-body">
+                <h3>咕哝 · AI 情绪陪伴平台</h3>
+                <p class="project-kicker">心理健康支持型多智能体应用 · 学生端 + 教师端 + 桌面陪伴机器人</p>
+                <p>学生端提供像素房间、宠物陪伴与倾诉整理；教师端通过审批式原文访问、Agent 工单与证据回溯，形成可审计的支持闭环。危机规则优先、最少必要数据，线上服务已上线并完成 ICP 备案。</p>
+                <div class="project-tags compact"><span>Vue 3</span><span>FastAPI</span><span>多智能体</span><span>已上线 · ICP 备案</span></div>
+                <div class="project-links">
+                  <a href="https://guunoo.online" target="_blank" rel="noopener noreferrer">在线体验 ↗</a>
+                  <a href="https://github.com/shen-szm/gunong-youth-mental-health-agent" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img src="assets/project-farm.jpg" alt="斗门智慧农田监测大屏界面，显示卫星地图与农情指标" loading="lazy" width="1280" height="726" />
+              </div>
+              <div class="project-body">
+                <h3>斗门智慧农田监测大屏</h3>
+                <p class="project-kicker">珠海斗门农情监测 · 卫星墒情 / 蒸散决策 / NDVI 苗情 / 预警值守</p>
+                <p>整合卫星底图、实时气象与官方预警、卫星表层墒情与 NDVI 苗情时序，并按 FAO-56 Penman-Monteith 计算参考蒸散与灌溉参考量。数据由服务端定时刷新缓存，农情日报自动汇总。</p>
+                <div class="project-tags compact"><span>数据可视化</span><span>卫星遥感</span><span>Node.js</span><span>农情预警</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/shen-szm/doumen-smart-farm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-mini reveal">
+              <div class="project-body">
+                <span class="mini-icon" aria-hidden="true">🧰</span>
+                <span class="mini-kicker">OPEN SOURCE</span>
+                <h3>MaintainerFlow</h3>
+                <p>隐私优先的开源维护工具：为开源维护者检查 issue、PR 与 release 里的维护缺口，提供 CLI 与 GitHub Action，默认本地分析、不上传代码。</p>
+                <div class="project-tags compact"><span>Python</span><span>GitHub Action</span><span>MIT</span></div>
+                <div class="project-links">
+                  <a href="https://github.com/shen-szm/maintainer-flow" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-mini reveal">
+              <div class="project-media">
+                <img src="assets/project-pcb.jpg" alt="圆形飞控板 PCB 布局图" loading="lazy" width="820" height="701" />
+              </div>
+              <div class="project-body">
+                <span class="mini-kicker">HARDWARE</span>
+                <h3>飞控板 PCB 元件位置图</h3>
+                <p>V2.0 Base / LCM 两版飞控板的交互式元件位置图，按 JLC / LCSC 料号快速定位元器件。</p>
+                <div class="project-tags compact"><span>交互图纸</span><span>LCSC 料号</span></div>
+                <div class="project-links">
+                  <a href="https://shen-szm.github.io/v20-base-pcb-map/" target="_blank" rel="noopener noreferrer">Base 版 ↗</a>
+                  <a href="https://shen-szm.github.io/v20-lcm-pcb-map/" target="_blank" rel="noopener noreferrer">LCM 版 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card project-mini reveal">
+              <div class="project-body">
+                <span class="mini-icon" aria-hidden="true">📅</span>
+                <span class="mini-kicker">TOOL</span>
+                <h3>课表空闲时间查询</h3>
+                <p>公开课表与共同空闲时间查询工具，把各自的课表放在一起，直接看出大家都有空的时段。</p>
+                <div class="project-tags compact"><span>纯前端</span><span>已上线</span></div>
+                <div class="project-links">
+                  <a href="https://kb.space-of-us.online/" target="_blank" rel="noopener noreferrer">打开工具 ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 荣誉奖项 ============ -->
+      <section class="section section-tinted" id="honors">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">HONORS &amp; AWARDS</p>
+            <h2>荣誉奖项</h2>
+            <p>以赛促学，两年多来累计获得的奖项、荣誉与科研成果。</p>
+          </div>
+
+          <div class="honor-stats reveal" aria-label="奖项统计">
+            <div><strong data-count="national">5</strong><span>国家级奖项</span></div>
+            <div><strong data-count="provincial">3</strong><span>省级奖项</span></div>
+            <div><strong data-count="school,college">9</strong><span>校院级奖项</span></div>
+            <div><strong data-count="honor">8</strong><span>荣誉表彰</span></div>
+            <div><strong data-count="research">3</strong><span>科研成果</span></div>
+          </div>
+
+          <div class="honor-toolbar reveal">
+            <div class="filter-chips" role="tablist" aria-label="按级别筛选奖项">
+              <button class="filter-chip is-active" type="button" role="tab" aria-selected="true" data-filter="all">全部</button>
+              <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="national">国家级</button>
+              <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="provincial">省级</button>
+              <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="school,college">校级 / 院级</button>
+              <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="honor">荣誉表彰</button>
+              <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="research">科研创新</button>
+            </div>
+            <p class="filter-note">点击可筛选 · 「负责人 / 成员」为团队项目中的角色</p>
+          </div>
+
+          <ol class="award-list reveal" id="awardList">
+            <li class="award-item" data-level="national">
+              <span class="award-date">2026.10</span>
+              <span class="badge level-national">国家级</span>
+              <div class="award-main"><strong>全国高校商业精英挑战赛创新创业竞赛创业计划赛道</strong><span>全国总决赛二等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="national">
+              <span class="award-date">2026.10</span>
+              <span class="badge level-national">国家级</span>
+              <div class="award-main"><strong>2026 年（第三届）全国大学生数据要素素质大赛</strong><span>全国一等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026.10</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>广州商学院「二等奖学金」</strong><span>2025—2026 学年 · 校级奖学金</span></div>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>暑期「三下乡」社会实践暨广东青年大学生「百千万工程」突击队行动</strong><span>优秀个人</span></div>
+            </li>
+            <li class="award-item" data-level="provincial">
+              <span class="award-date">2026.07</span>
+              <span class="badge level-provincial">省级</span>
+              <div class="award-main"><strong>中国大学生飞行器设计创新大赛南部赛区选拔赛</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="provincial">
+              <span class="award-date">2026.07</span>
+              <span class="badge level-provincial">省级</span>
+              <div class="award-main"><strong>第二十八届中国机器人及人工智能大赛广东省选拔赛</strong><span>三等奖 · 创新赛-智能文化创新赛</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="provincial">
+              <span class="award-date">2026.07</span>
+              <span class="badge level-provincial">省级</span>
+              <div class="award-main"><strong>第三届大学生数据要素素质大赛广东赛区</strong><span>一等奖</span></div>
+              <span class="badge badge-role">成员</span>
+            </li>
+            <li class="award-item" data-level="national">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-national">国家级</span>
+              <div class="award-main"><strong>第九届全国大学生创新体验竞赛「创新制作」</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="school">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-school">校级</span>
+              <div class="award-main"><strong>第三届「讯飞杯」程序设计大赛广州商学院校赛</strong><span>三等奖 · 作品《哆唻 A 心理健康智能伴侣》</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>管理学院 2025—2026 学年团委工作考核</strong><span>优秀部门负责人</span></div>
+            </li>
+            <li class="award-item" data-level="research">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-research">科研</span>
+              <div class="award-main"><strong>大学生创新创业训练计划项目</strong><span>省级结项</span></div>
+            </li>
+            <li class="award-item" data-level="research">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-research">科研</span>
+              <div class="award-main"><strong>大学生创新创业训练计划项目</strong><span>校级立项</span></div>
+            </li>
+            <li class="award-item" data-level="research">
+              <span class="award-date">2026.06</span>
+              <span class="badge level-research">科研</span>
+              <div class="award-main"><strong>计算机软件著作权</strong><span>已登记 1 项 · 已受理 1 项</span></div>
+            </li>
+            <li class="award-item" data-level="national">
+              <span class="award-date">2026.05</span>
+              <span class="badge level-national">国家级</span>
+              <div class="award-main"><strong>2026 年全国企业竞争模拟大赛企业运营赛道本科组</strong><span>三等奖</span></div>
+              <span class="badge badge-role">成员</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026.05</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>广州商学院 2025 年度五四评优</strong><span>年度「优秀共青团员」</span></div>
+            </li>
+            <li class="award-item" data-level="college">
+              <span class="award-date">2026.05</span>
+              <span class="badge level-college">院级</span>
+              <div class="award-main"><strong>「乡约振兴，网绘蓝图」乡村振兴网页与可视化海报设计大赛</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026.05</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>广东省高校图书馆「学问杯」影评大赛</strong><span>三等奖</span></div>
+            </li>
+            <li class="award-item" data-level="college">
+              <span class="award-date">2026.04</span>
+              <span class="badge level-college">院级</span>
+              <div class="award-main"><strong>「智汇杯」计算机设计大赛数据可视化类</strong><span>二等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2026.03</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>「广商的春天」校园摄影大赛</strong><span>二等奖</span></div>
+            </li>
+            <li class="award-item" data-level="school">
+              <span class="award-date">2026.03</span>
+              <span class="badge level-school">校级</span>
+              <div class="award-main"><strong>全国高校商业精英挑战赛品牌策划竞赛广州商学院校赛</strong><span>一等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="college">
+              <span class="award-date">2026.03</span>
+              <span class="badge level-college">院级</span>
+              <div class="award-main"><strong>中国国际大学生创新大赛（2026）广州商学院管理学院初赛</strong><span>一等奖</span></div>
+              <span class="badge badge-role">成员</span>
+            </li>
+            <li class="award-item" data-level="college">
+              <span class="award-date">2026.03</span>
+              <span class="badge level-college">院级</span>
+              <div class="award-main"><strong>中国国际大学生创新大赛（2026）广州商学院管理学院初赛</strong><span>二等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="school">
+              <span class="award-date">2025.12</span>
+              <span class="badge level-school">校级</span>
+              <div class="award-main"><strong>广州商学院第十五届「挑战杯」大学生创业计划竞赛</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="school">
+              <span class="award-date">2025.12</span>
+              <span class="badge level-school">校级</span>
+              <div class="award-main"><strong>2025 年广州商学院模拟政协提案大赛</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="school">
+              <span class="award-date">2025.12</span>
+              <span class="badge level-school">校级</span>
+              <div class="award-main"><strong>第十届学生社团文化节之岭南美食文化主题设计大赛</strong><span>三等奖</span></div>
+              <span class="badge badge-role">负责人</span>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2025.11</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>广州商学院「二等奖学金」</strong><span>2024—2025 学年 · 校级奖学金</span></div>
+            </li>
+            <li class="award-item" data-level="honor">
+              <span class="award-date">2025.11</span>
+              <span class="badge level-honor">荣誉</span>
+              <div class="award-main"><strong>2025 年暑期「三下乡」社会实践暨广东青年大学生「百千万工程」突击队行动</strong><span>优秀个人</span></div>
+            </li>
+            <li class="award-item" data-level="national">
+              <span class="award-date">2025.11</span>
+              <span class="badge level-national">国家级</span>
+              <div class="award-main"><strong>全国大学生商务谈判大赛（「商谈赢家杯」）</strong><span>全国二等奖</span></div>
+              <span class="badge badge-role">成员</span>
+            </li>
+          </ol>
+
+          <div class="cert-wall reveal">
+            <div class="moments-head">
+              <h3>证书墙</h3>
+              <p>点击证书可查看大图</p>
+            </div>
+            <div class="cert-grid">
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-data.jpg" data-caption="全国大学生数据要素素质大赛 · 全国一等奖">
+                <img src="assets/cert-data.jpg" alt="全国大学生数据要素素质大赛全国一等奖证书" loading="lazy" width="880" height="660" /><span>数据要素大赛 · 全国一等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-elite.jpg" data-caption="全国高校商业精英挑战赛创业计划赛道 · 全国总决赛二等奖">
+                <img src="assets/cert-elite.jpg" alt="全国高校商业精英挑战赛创业计划赛道全国总决赛二等奖证书" loading="lazy" width="880" height="660" /><span>商业精英挑战赛 · 全国二等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-innovation.jpg" data-caption="第九届全国大学生创新体验竞赛「创新制作」 · 三等奖">
+                <img src="assets/cert-innovation.jpg" alt="第九届全国大学生创新体验竞赛创新制作三等奖证书" loading="lazy" width="880" height="660" /><span>创新体验竞赛 · 三等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-sim.jpg" data-caption="2026 年全国企业竞争模拟大赛 · 三等奖">
+                <img src="assets/cert-sim.jpg" alt="2026 年全国企业竞争模拟大赛三等奖证书" loading="lazy" width="880" height="660" /><span>企业竞争模拟大赛 · 三等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-negotiation.jpg" data-caption="全国大学生商务谈判大赛「商谈赢家杯」 · 全国二等奖">
+                <img src="assets/cert-negotiation.jpg" alt="全国大学生商务谈判大赛全国二等奖证书" loading="lazy" width="880" height="659" /><span>商务谈判大赛 · 全国二等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-cuadc.jpg" data-caption="中国大学生飞行器设计创新大赛南部赛区 · 三等奖">
+                <img src="assets/cert-cuadc.jpg" alt="中国大学生飞行器设计创新大赛南部赛区三等奖证书" loading="lazy" width="880" height="660" /><span>飞行器设计创新大赛 · 赛区三等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-robot.jpg" data-caption="第二十八届中国机器人及人工智能大赛广东省选拔赛 · 三等奖">
+                <img src="assets/cert-robot.jpg" alt="中国机器人及人工智能大赛广东省选拔赛三等奖证书" loading="lazy" width="880" height="659" /><span>机器人及人工智能大赛 · 省赛三等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-vis.jpg" data-caption="「智汇杯」计算机设计大赛数据可视化类 · 二等奖">
+                <img src="assets/cert-vis.jpg" alt="智汇杯计算机设计大赛数据可视化类二等奖奖状" loading="lazy" width="880" height="660" /><span>智汇杯计算机设计大赛 · 二等奖</span>
+              </button>
+              <button class="cert-item" type="button" data-lightbox="certs" data-full="assets/cert-xunfei.jpg" data-caption="第三届「讯飞杯」程序设计大赛校赛 · 三等奖">
+                <img src="assets/cert-xunfei.jpg" alt="第三届讯飞杯程序设计大赛广州商学院校赛三等奖证书" loading="lazy" width="880" height="661" /><span>讯飞杯程序设计大赛 · 三等奖</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ AI 岗位匹配器 ============ -->
+      <section class="section match-section" id="match">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">JD MATCHER</p>
+            <h2>AI 岗位匹配器</h2>
+            <p>粘贴岗位 JD 或上传 TXT / PDF 文件，实时查看我与岗位的匹配度。所有分析都在浏览器本地完成，不会上传任何内容。</p>
+          </div>
+
+          <div class="matcher-layout">
+            <form class="jd-card" id="jdForm">
+              <label class="upload-box" for="jdFile">
+                <span class="upload-icon" aria-hidden="true">↑</span>
+                <span class="upload-title">上传 JD 文件</span>
+                <span class="upload-note">支持 .txt / .pdf，或直接在下方粘贴</span>
+                <input id="jdFile" type="file" accept=".txt,.pdf,text/plain,application/pdf" hidden />
+              </label>
+              <label class="textarea-label" for="jdText">JD 文本</label>
+              <textarea
+                id="jdText"
+                placeholder="请粘贴岗位职责、任职要求、加分项等内容。例如：负责无人机视觉识别算法研发，参与飞控调试与航线规划，分析飞行日志并定位姿态异常…"
+                spellcheck="false"
+              ></textarea>
+              <div class="form-row">
+                <button class="button button-primary" type="submit">生成匹配报告</button>
+                <button class="button button-ghost" type="button" id="loadDemo">载入示例 JD（无人机视觉算法实习生）</button>
+              </div>
+              <p class="privacy-note">🔒 隐私提示：文件不会被上传，JD 内容只在当前浏览器中分析。匹配结果由关键词与简历证据计算得出，仅供参考。</p>
+            </form>
+
+            <aside class="result-card" aria-live="polite">
+              <div class="score-ring" id="scoreRing" style="--score: 0">
+                <span id="scoreValue">0</span>
+                <small>匹配分</small>
+              </div>
+              <div>
+                <p class="result-label">当前结论</p>
+                <h3 id="resultTitle">等待 JD 输入</h3>
+                <p id="resultSummary">上传或粘贴 JD 后，我会根据岗位关键词与个人经历证据生成匹配分析。</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="analysis-grid" id="analysisGrid"></div>
+          <div class="insight-panel" id="insightPanel">
+            <h3>面试表达建议</h3>
+            <p>生成报告后，这里会给出适合在面试或作品集中强化的表达。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 联系我 ============ -->
+      <section class="section section-tinted contact-section" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>联系我</h2>
+          </div>
+          <div class="contact-grid">
+            <article class="contact-card reveal">
+              <h3>联系方式</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">📍</span>
+                  <div><small>所在地</small><strong>广州，中国</strong></div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">🎓</span>
+                  <div><small>院校</small><strong>广州商学院 · 管理学院 · 市场营销 2024 级</strong></div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">🐙</span>
+                  <div><small>GitHub</small><a href="https://github.com/shen-szm" target="_blank" rel="noopener noreferrer">github.com/shen-szm ↗</a></div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">🤖</span>
+                  <div><small>咕哝在线</small><a href="https://guunoo.online" target="_blank" rel="noopener noreferrer">guunoo.online ↗</a></div>
+                </div>
+                <!-- 想公开邮箱 / 电话 / 微信？复制下面这段并去掉注释，填上你的信息
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">📧</span>
+                  <div><small>邮箱</small><a href="mailto:你的邮箱">你的邮箱</a></div>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">📱</span>
+                  <div><small>电话 / 微信同号</small><a href="tel:你的手机号">你的手机号</a></div>
+                </div>
+                -->
+              </div>
+            </article>
+            <article class="contact-card contact-cta reveal">
+              <h3>一起做点有意思的事</h3>
+              <p>无论是比赛组队、项目合作，还是想聊聊无人机、AI 应用或校园活动，都欢迎找我。点击下面的按钮，看看我正在做什么。</p>
+              <div class="cta-actions">
+                <a class="button button-light" href="https://github.com/shen-szm" target="_blank" rel="noopener noreferrer">查看我的 GitHub</a>
+                <a class="button button-outline-light" href="https://guunoo.online" target="_blank" rel="noopener noreferrer">在线体验咕哝</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 沈展鸣 Shen Zhanming · 把「敢想」飞成现实</p>
+      <p class="footer-note">HTML / CSS / JS 手写 · 托管于 GitHub Pages</p>
+    </footer>
+
+    <!-- 匹配报告弹窗 -->
+    <div class="modal" id="matchModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="matchModalTitle">
+        <button class="modal-close" type="button" id="matchModalClose" aria-label="关闭匹配报告">×</button>
+        <div class="modal-head">
+          <div class="score-ring modal-score-ring" id="modalScoreRing" style="--score: 0">
+            <span id="modalScoreValue">0</span>
+            <small>匹配分</small>
+          </div>
+          <div>
+            <p class="result-label">AI 岗位匹配器</p>
+            <h2 id="matchModalTitle">等待 JD 输入</h2>
+            <p id="modalResultSummary">粘贴或上传 JD 后，会在这里生成匹配分析。</p>
+          </div>
+        </div>
+        <div class="modal-analysis-grid" id="modalAnalysisGrid"></div>
+        <div class="modal-insight-panel" id="modalInsightPanel"></div>
+      </section>
+    </div>
+
+    <!-- 图片大图查看 -->
+    <div class="modal lightbox" id="lightbox" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="lightbox-panel" role="dialog" aria-modal="true" aria-label="查看大图">
+        <button class="modal-close" type="button" id="lightboxClose" aria-label="关闭大图">×</button>
+        <button class="lightbox-nav lightbox-prev" type="button" id="lightboxPrev" aria-label="上一张">‹</button>
+        <figure>
+          <img id="lightboxImage" src="" alt="" />
+          <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-nav lightbox-next" type="button" id="lightboxNext" aria-label="下一张">›</button>
+      </section>
+    </div>
+
+    <button class="music-pill" id="musicPlayer" type="button" aria-label="播放或暂停背景音乐，双击切换下一首" title="点击播放 / 暂停，双击换一首">
+      <span class="music-icon" id="musicIcon" aria-hidden="true">▶</span>
+      <span class="music-text">
+        <strong id="musicStatus">和展鸣一起听歌</strong>
+        <b id="musicTitle">展鸣的合成电台</b>
+        <small id="musicArtist">点击开始，播放后可暂停</small>
+      </span>
+    </button>
+
+    <button class="back-top-button" id="backTopButton" type="button" aria-label="返回顶部">
+      <span class="back-top-speech">点我返回顶部</span>
+      <svg class="pixel-drone" aria-hidden="true" viewBox="0 0 72 52" role="img">
+        <line class="drone-arm" x1="18" y1="22" x2="54" y2="22" />
+        <line class="drone-arm" x1="10" y1="18" x2="18" y2="22" />
+        <line class="drone-arm" x1="54" y1="22" x2="62" y2="18" />
+        <rect class="drone-rotor" x="2" y="12" width="18" height="5" rx="2.5" />
+        <rect class="drone-rotor" x="52" y="12" width="18" height="5" rx="2.5" />
+        <rect class="drone-body" x="24" y="16" width="24" height="18" rx="7" />
+        <circle class="drone-eye" cx="32" cy="25" r="2.2" />
+        <circle class="drone-eye" cx="40" cy="25" r="2.2" />
+        <rect class="drone-leg" x="27" y="36" width="4" height="9" rx="2" />
+        <rect class="drone-leg" x="41" y="36" width="4" height="9" rx="2" />
+      </svg>
+    </button>
+    <div class="toast" id="homeToast" role="status" aria-live="polite">又回到顶部啦</div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
