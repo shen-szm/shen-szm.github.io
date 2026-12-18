@@ -488,7 +488,7 @@ button {
   isolation: isolate;
   display: flex;
   align-items: center;
-  min-height: 100svh;
+  min-height: min(88svh, 820px);
   padding: calc(var(--header-h) + 30px) 0 92px;
   overflow: hidden;
   color: #fff;
@@ -609,6 +609,12 @@ button {
   line-height: 1.04;
   letter-spacing: 0.01em;
   text-shadow: 0 12px 40px rgba(4, 9, 24, 0.45);
+}
+
+.hero-copy .grad-text {
+  background: none;
+  color: #c2ded9;
+  -webkit-text-fill-color: currentColor;
 }
 
 .hero-lede {
@@ -822,7 +828,7 @@ button {
 }
 
 .profile-intro {
-  min-height: calc(1.75em * 4);
+  min-height: calc(1.75em * 2);
   margin-top: 16px;
   color: var(--ink-soft);
   font-size: 15px;
@@ -1501,6 +1507,36 @@ button {
 }
 
 /* ---------- 8. 项目经历 ---------- */
+#projects {
+  padding-top: clamp(42px, 5vw, 76px);
+}
+
+#projects .section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  max-width: none;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+#projects .eyebrow {
+  width: 100%;
+  margin: 0;
+}
+
+#projects .section-heading a:hover {
+  text-decoration: underline;
+}
+
+#tools {
+  margin: 48px 0 18px;
+  font-size: 24px;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1508,7 +1544,7 @@ button {
 }
 
 .project-card {
-  grid-column: span 2;
+  grid-column: span 3;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -1525,8 +1561,7 @@ button {
 }
 
 .project-card.project-feature {
-  grid-column: span 4;
-  grid-row: span 2;
+  align-self: start;
   border-color: rgba(255, 255, 255, 0.1);
   background: linear-gradient(155deg, #15224a 0%, #0c1430 58%, #1c1340 100%);
   color: #fff;
@@ -1540,7 +1575,48 @@ button {
 }
 
 .project-feature .project-media {
-  aspect-ratio: 21 / 9;
+  aspect-ratio: 16 / 9;
+}
+
+.studio-card .project-media {
+  background: #dfe7df;
+}
+
+.studio-card .project-media img {
+  object-fit: contain;
+}
+
+.project-feature details {
+  margin-top: 8px;
+}
+
+.project-feature summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding-block: 10px;
+}
+
+#projects .project-links {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+#projects .project-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: var(--blue-deep);
+}
+
+#projects .studio-card .project-links a:first-child {
+  padding: 0 16px;
+  background: #335952;
+  color: white;
+  border-radius: 12px;
+}
+
+.project-mini {
+  grid-column: span 2;
 }
 
 .project-media img {
@@ -2545,6 +2621,15 @@ button {
   transition: transform 0.2s ease, background-color 0.3s ease;
 }
 
+.music-pill:not(:hover):not(:focus-visible) {
+  padding: 2px;
+}
+
+.music-pill:not(:hover):not(:focus-visible) .music-text,
+.back-top-button:not(:hover) .back-top-speech {
+  display: none;
+}
+
 .music-pill:hover {
   transform: translateY(-2px);
 }
@@ -2773,10 +2858,7 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .project-card.project-feature {
-    grid-column: span 6;
-    grid-row: auto;
-  }
+
 }
 
 @media (max-width: 1024px) {
@@ -2997,8 +3079,8 @@ button {
   }
 
   .music-pill {
-    right: 74px;
-    max-width: none;
+    left: 6px;
+    bottom: 8px;
   }
 
   .music-text b {
@@ -3030,13 +3112,18 @@ button {
   }
 
   .nav {
-    gap: 14px;
+    gap: clamp(6px, 3vw, 14px);
     font-size: 14px;
   }
 
   .metric-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
   }
+
+  .metric-grid div { padding-inline: 0; }
+  .metric-grid strong { font-size: 16px; }
+  .metric-grid span { font-size: 11px; }
+
 
   .status-pill {
     justify-content: space-between;
