@@ -1560,6 +1560,85 @@ button {
   box-shadow: var(--card-shadow-hover);
 }
 
+.project-card.echo-project {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  background: var(--surface);
+}
+
+.echo-project .project-body {
+  padding: clamp(22px, 2.4vw, 36px);
+}
+
+.echo-project h3 {
+  font-size: clamp(22px, 2vw, 30px);
+}
+
+.echo-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  padding: 16px 16px 16px 0;
+}
+
+.echo-photos button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #182127;
+}
+
+.echo-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.echo-photos span {
+  display: block;
+  padding: 10px 4px;
+  color: white;
+  font-size: 13px;
+}
+
+.echo-photos button:is(:hover,:focus-visible) {
+  outline: 3px solid var(--blue);
+  outline-offset: 1px;
+}
+
+.flight-link {
+  color: #b9e4db;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.flight-training {
+  margin-top: 36px;
+  padding: 24px;
+  border-inline-start: 4px solid #628c84;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.flight-training p:last-child {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+@media (max-width: 930px) {
+  .project-card.echo-project { grid-template-columns: minmax(0, 1fr); }
+  .echo-photos { padding: 0 12px 14px; }
+  .echo-photos span { font-size: 12px; }
+}
+
 .project-card.project-feature {
   align-self: start;
   border-color: rgba(255, 255, 255, 0.1);

@@ -6,14 +6,14 @@
     <title>沈展鸣 Shen Zhanming · 把「敢想」飞成现实</title>
     <meta
       name="description"
-      content="沈展鸣的个人网站：广州商学院市场营销 2024 级，低空飞行器工作室负责人。无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏与 AI 科普创作工作台，以及学业、任职、荣誉与志愿服务经历。"
+      content="沈展鸣的个人网站：广州商学院市场营销 2024 级，低空飞行器工作室负责人。EchoPals 陪伴型机器人、无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏与 AI 科普创作工作台，以及学业、任职、荣誉与志愿服务经历。"
     />
     <meta name="theme-color" content="#0a1020" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="沈展鸣 Shen Zhanming · 把「敢想」飞成现实" />
     <meta
       property="og:description"
-      content="市场营销专业出身，自学飞控与视觉算法。无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏与 AI 科普创作工作台。"
+      content="市场营销专业出身，自学飞控与视觉算法。EchoPals 陪伴型机器人、无人机视觉识别与航路规划、AI 情绪陪伴平台咕哝、智慧农田监测大屏与 AI 科普创作工作台。"
     />
     <meta property="og:image" content="assets/hero-cockpit.jpg" />
     <meta property="og:locale" content="zh_CN" />
@@ -35,7 +35,7 @@
         }
       })();
     </script>
-    <link rel="stylesheet" href="styles.css?v=portfolio2" />
+    <link rel="stylesheet" href="styles.css?v=portfolio3" />
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -97,7 +97,7 @@
                 <div><strong>5 项</strong><span>国家级奖项</span></div>
                 <div><strong>272h+</strong><span>志愿服务</span></div>
               </div>
-              <p class="profile-intro typewriter-intro">我带队做过无人机视觉识别与航路规划，也参与了「咕哝」的 AI 陪伴产品设计。</p>
+              <p class="profile-intro typewriter-intro">我带队制作了 EchoPals 陪伴型机器人样机，也做无人机视觉识别与航路规划。</p>
               <div class="hero-match-card" aria-label="首页 JD 快速匹配">
                 <label for="quickJdText">AI 岗位匹配器</label>
                 <div class="quick-match-row">
@@ -127,6 +127,27 @@
           </div>
 
           <div class="project-grid">
+            <article class="project-card echo-project reveal" id="echopals">
+              <div class="project-body">
+                <p class="project-kicker">机器人交互设计 · 项目负责人</p>
+                <h3>EchoPals 陪伴型机器人</h3>
+                <p>说完一句话，怎么知道机器人听见了？我带队制作了桌面和履带式样机，测试语音对话时屏幕上的表情和文字能否跟着切换。</p>
+                <p>聆听时，屏幕显示「聆听中」和等待表情。轮到机器人说话时，前灯亮起，屏幕换成笑脸并显示回答。</p>
+                <div class="project-tags compact"><span>省级大创结项</span><span>样机组装</span><span>语音与表情测试</span></div>
+              </div>
+              <div class="echo-photos" aria-label="样机实拍，点击放大">
+                <button type="button" data-lightbox="echopals" data-full="assets/echopals-build.jpg" data-caption="EchoPals · 桌面样机组装与表情测试">
+                  <img src="assets/echopals-build.jpg" alt="桌面样机组装与表情测试" loading="lazy" /><span>样机组装</span>
+                </button>
+                <button type="button" data-lightbox="echopals" data-full="assets/echopals-listen.jpg" data-caption="EchoPals · 履带式样机聆听中">
+                  <img src="assets/echopals-listen.jpg" alt="履带式样机聆听中" loading="lazy" /><span>聆听中</span>
+                </button>
+                <button type="button" data-lightbox="echopals" data-full="assets/echopals-reply.jpg" data-caption="EchoPals · 亮灯回应与表情切换">
+                  <img src="assets/echopals-reply.jpg" alt="亮灯回应与表情切换" loading="lazy" /><span>亮灯回应</span>
+                </button>
+              </div>
+            </article>
+
             <article class="project-card studio-card reveal">
               <a class="project-media" href="https://shen-szm.github.io/growth-workbench/wheel.html" target="_blank" rel="noopener noreferrer">
                 <img src="assets/project-wheel.jpg" alt="打开车轮实验，对比真实转动与相机画面" loading="lazy" />
@@ -152,6 +173,7 @@
                 <h3>读懂大地 · 飞轮未来</h3>
                 <p class="project-kicker">基于视觉识别与自适应航线的智慧农业解决方案 · 负责人</p>
                 <p class="feature-copy">为了解决转弯偏航和识别不稳的问题，我和队员逐条比对飞控日志，在操场和楼顶采集样本，按光照与背景分类训练，再回到现场试飞。</p>
+                <a class="flight-link" href="#flight-training">轻型无人机安全操控理论培训合格 · 查看证明信息 ↓</a>
                 <details>
                   <summary>全国二等奖 · 查看研发与获奖历程</summary>
                 <div class="project-stats">
@@ -164,7 +186,6 @@
                 </p>
                 <ol class="milestones" aria-label="项目里程碑">
                   <li><time>2024</time><span>起步方案《基于视觉识别与自动航线的农业施肥方案》获“挑战杯”广东青年大学生创新创业大赛“绿美广东”专项赛二等奖</span></li>
-                  <li><time>2026.06</time><span>主持的大创项目获省级结项、校级立项；计算机软件著作权已登记 1 项、受理 1 项</span></li>
                   <li><time>2026.07</time><span>中国大学生飞行器设计创新大赛南部赛区三等奖，中国机器人及人工智能大赛广东省选拔赛三等奖</span></li>
                   <li><time>2026.10</time><span>《读懂大地 · 飞轮未来》获全国高校商业精英挑战赛创业计划赛道全国总决赛二等奖，并继续向真实场景延伸</span></li>
                 </ol>
@@ -173,8 +194,6 @@
                   <span>视觉识别</span>
                   <span>航路规划</span>
                   <span>样本采集与模型训练</span>
-                  <span>大创省级结项</span>
-                  <span>软件著作权</span>
                 </div>
                 </details>
               </div>
@@ -281,7 +300,7 @@
               <span class="ability-icon coral" aria-hidden="true">📊</span>
               <h3>数据与商业洞察</h3>
               <strong>市场营销 × 数据分析</strong>
-              <p>用商科视角做技术项目：牵头项目获全国大学生数据要素素质大赛全国一等奖；搭建珠海斗门智慧农田监测大屏与 AI 科普创作工作台，把卫星墒情、蒸散决策与 NDVI 苗情做成一眼能读懂的农情看板。</p>
+              <p>用商科视角做技术项目：牵头项目获全国大学生数据要素素质大赛全国一等奖；搭建珠海斗门智慧农田监测大屏，把卫星墒情、蒸散决策与 NDVI 苗情做成一眼能读懂的农情看板。</p>
             </article>
             <article class="reveal">
               <span class="ability-icon mint" aria-hidden="true">🧭</span>
@@ -552,7 +571,7 @@
             <li class="award-item" data-level="research">
               <span class="award-date">2026.06</span>
               <span class="badge level-research">科研</span>
-              <div class="award-main"><strong>大学生创新创业训练计划项目</strong><span>省级结项</span></div>
+              <div class="award-main"><strong>EchoPals 陪伴型机器人</strong><span>大学生创新创业训练计划 · 省级结项 · 负责人</span></div>
             </li>
             <li class="award-item" data-level="research">
               <span class="award-date">2026.06</span>
@@ -650,6 +669,12 @@
               <span class="badge badge-role">成员</span>
             </li>
           </ol>
+
+          <aside class="flight-training reveal" id="flight-training" aria-labelledby="training-name">
+            <p class="eyebrow">无人机 · 理论培训</p>
+            <h3 id="training-name">轻型民用无人驾驶航空器安全操控理论培训合格证明</h3>
+            <p>中国民用航空局飞行标准司 · 已完成理论培训并通过考试</p>
+          </aside>
 
           <div class="cert-wall reveal">
             <div class="moments-head">
